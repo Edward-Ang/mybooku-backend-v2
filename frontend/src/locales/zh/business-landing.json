@@ -1,0 +1,56 @@
+{
+  "loading": {
+    "title": "加载中..."
+  },
+  "error": {
+    "notFound": "未找到商家",
+    "notFoundMessage": "您要查找的商家不存在或已不再可用。"
+  },
+  "sections": {
+    "contactInformation": "联系信息",
+    "operatingHours": "营业时间",
+    "ourServices": "我们的服务"
+  },
+  "contact": {
+    "address": "地址",
+    "phone": "电话",
+    "email": "电子邮件",
+    "timeZone": "时区"
+  },
+  "services": {
+    "duration": "{duration} 分钟",
+    "paymentOption": {
+      "postpaid": "服务后付款"
+    }
+  },
+  "cta": {
+    "bookAppointment": "预约",
+    "bookDescription": "点击上方按钮安排您的预约"
+  },
+  "photos": {
+    "title": "照片",
+    "viewAllPhotos": "查看所有照片",
+    "viewAll": "查看全部"
+  },
+  "operatingHours": {
+    "hoursNotAvailable": "营业时间不可用",
+    "loading": "加载中...",
+    "openNow": "现在营业",
+    "closed": "已关闭",
+    "statusUnavailable": "状态不可用",
+    "opens": "开始营业",
+    "closes": "结束营业",
+    "at": "于",
+    "today": "今天",
+    "closedAllDay": "休息",
+    "days": {
+      "sun": "周日",
+      "mon": "周一",
+      "tue": "周二",
+      "wed": "周三",
+      "thu": "周四",
+      "fri": "周五",
+      "sat": "周六"
+    }
+  }
+}

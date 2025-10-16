@@ -1,0 +1,89 @@
+{
+  "booking": {
+    "loading": "Memuatkan...",
+    "businessNotFound": "Perniagaan Tidak Dijumpai",
+    "unableToLoadBusiness": "Tidak dapat memuatkan perniagaan",
+    "goHome": "Ke Halaman Utama",
+    "backTo": "Kembali ke {businessName}"
+  },
+  "steps": {
+    "service": "Perkhidmatan",
+    "date": "Tarikh",
+    "time": "Masa",
+    "details": "Butiran"
+  },
+  "serviceSelection": {
+    "title": "Pilih Perkhidmatan",
+    "noServices": "Tiada perkhidmatan tersedia pada masa ini.",
+    "duration": "{duration} min"
+  },
+  "dateSelection": {
+    "title": "Pilih Tarikh",
+    "previousMonth": "Bulan sebelumnya",
+    "nextMonth": "Bulan berikutnya",
+    "days": {
+      "sun": "Ahad",
+      "mon": "Isn",
+      "tue": "Sel",
+      "wed": "Rab",
+      "thu": "Kha",
+      "fri": "Jum",
+      "sat": "Sab"
+    }
+  },
+  "timeSelection": {
+    "title": "Pilih Masa",
+    "loadingSlots": "Memuatkan masa yang tersedia...",
+    "noSlots": {
+      "title": "Tiada Slot Masa Tersedia",
+      "message": "Semua slot masa untuk tarikh ini sudah penuh. Sila pilih tarikh lain."
+    },
+    "slotUnavailable": {
+      "title": "Slot Masa Tidak Lagi Tersedia",
+      "message": "Sila pilih slot masa lain daripada pilihan yang tersedia di bawah."
+    },
+    "lateNight": "Lewat Malam",
+    "morning": "Pagi",
+    "afternoon": "Petang",
+    "evening": "Malam"
+  },
+  "customerInfo": {
+    "title": "Butiran Anda",
+    "fullName": "Nama Penuh",
+    "email": "E-mel",
+    "phone": "Nombor Telefon",
+    "placeholders": {
+      "name": "Ahmad Ali",
+      "email": "ahmad@contoh.com",
+      "phone": "+60 12-345 6789"
+    }
+  },
+  "bookingSummary": {
+    "title": "Ringkasan Tempahan",
+    "service": "Perkhidmatan",
+    "date": "Tarikh",
+    "time": "Masa",
+    "total": "Jumlah",
+    "notSelected": "Tidak dipilih",
+    "minutes": "{duration} minit"
+  },
+  "bookingButtons": {
+    "confirmBooking": "Sahkan Tempahan",
+    "creatingBooking": "Membuat Tempahan...",
+    "addToCalendar": "Tambah ke Kalendar Google",
+    "backToBusiness": "Kembali ke Perniagaan",
+    "bookAnother": "Tempah Lagi"
+  },
+  "bookingSuccess": {
+    "title": "Tempahan Disahkan!",
+    "message": "Tempahan anda telah berjaya dibuat. Anda akan menerima e-mel pengesahan tidak lama lagi.",
+    "bookingNumber": "Nombor Tempahan",
+    "labels": {
+      "business": "Perniagaan",
+      "service": "Perkhidmatan",
+      "dateTime": "Tarikh & Masa",
+      "contact": "Perhubungan"
+    },
+    "dateTimeFormat": "{date} pada {time}"
+  }
+}

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Received</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            line-height: 1.5;
+            color: #333333;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 560px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        .header {
+            background: #10b981;
+            color: white;
+            padding: 32px 24px;
+            text-align: center;
+        }
+        .header-title {
+            font-size: 24px;
+            font-weight: 700;
+            margin: 0;
+        }
+        .content {
+            padding: 32px 24px;
+        }
+        .greeting {
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+        .success-box {
+            background-color: #d1fae5;
+            border-left: 4px solid #10b981;
+            padding: 16px;
+            margin: 24px 0;
+            border-radius: 4px;
+        }
+        .success-box strong {
+            display: block;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+        .info-card {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .info-item {
+            margin: 12px 0;
+            padding: 8px 0;
+            border-bottom: 1px solid #f1f5f9;
+        }
+        .info-item:last-child { border-bottom: none; }
+        .info-label {
+            font-weight: 600;
+            color: #475569;
+            font-size: 14px;
+        }
+        .info-value {
+            color: #1e293b;
+            font-size: 16px;
+            margin-top: 4px;
+        }
+        .button {
+            display: inline-block;
+            padding: 14px 32px;
+            background-color: #4f46e5;
+            color: white !important;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            margin: 24px 0;
+            text-align: center;
+        }
+        .button:hover {
+            background-color: #4338ca;
+        }
+        .footer {
+            text-align: center;
+            padding: 24px;
+            color: #64748b;
+            font-size: 14px;
+            border-top: 1px solid #e2e8f0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="header-title">✓ Payment Received</h1>
+        </div>
+        <div class="content">
+            <p class="greeting">Hi {{userName}},</p>
+
+            <div class="success-box">
+                <strong>Payment Successful!</strong>
+            </div>
+
+            <p>Thank you for your payment of <strong>${{amount}}</strong> for your <strong>{{planName}}</strong> subscription.</p>
+
+            <div class="info-card">
+                <div class="info-item">
+                    <div class="info-label">Amount Paid</div>
+                    <div class="info-value">${{amount}}</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Subscription Plan</div>
+                    <div class="info-value">{{planName}}</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Next Billing Date</div>
+                    <div class="info-value">{{nextBillingDate}}</div>
+                </div>
+            </div>
+
+            <a href="{{subscriptionUrl}}" class="button">View Subscription</a>
+
+            <p>Thank you for your continued support!</p>
+
+            <p>Best regards,<br>The BookApp Team</p>
+        </div>
+        <div class="footer">
+            <p>© {{year}} BookApp. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

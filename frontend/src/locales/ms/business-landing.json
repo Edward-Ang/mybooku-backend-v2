@@ -1,0 +1,56 @@
+{
+  "loading": {
+    "title": "Memuatkan perniagaan..."
+  },
+  "error": {
+    "notFound": "Perniagaan Tidak Dijumpai",
+    "notFoundMessage": "Perniagaan yang anda cari tidak wujud atau tidak lagi tersedia."
+  },
+  "sections": {
+    "contactInformation": "Maklumat Perhubungan",
+    "operatingHours": "Waktu Operasi",
+    "ourServices": "Perkhidmatan Kami"
+  },
+  "contact": {
+    "address": "Alamat",
+    "phone": "Telefon",
+    "email": "E-mel",
+    "timeZone": "Zon Masa"
+  },
+  "services": {
+    "duration": "{duration} min",
+    "paymentOption": {
+      "postpaid": "Bayar selepas perkhidmatan"
+    }
+  },
+  "cta": {
+    "bookAppointment": "Tempah Temu Janji",
+    "bookDescription": "Klik butang di atas untuk menjadualkan temu janji anda"
+  },
+  "photos": {
+    "title": "Foto",
+    "viewAllPhotos": "Lihat semua foto",
+    "viewAll": "Lihat semua"
+  },
+  "operatingHours": {
+    "hoursNotAvailable": "Waktu tidak tersedia",
+    "loading": "Memuatkan...",
+    "openNow": "Buka Sekarang",
+    "closed": "Tutup",
+    "statusUnavailable": "Status tidak tersedia",
+    "opens": "Buka",
+    "closes": "Tutup",
+    "at": "pada",
+    "today": "Hari Ini",
+    "closedAllDay": "Tutup",
+    "days": {
+      "sun": "Ahad",
+      "mon": "Isnin",
+      "tue": "Selasa",
+      "wed": "Rabu",
+      "thu": "Khamis",
+      "fri": "Jumaat",
+      "sat": "Sabtu"
+    }
+  }
+}

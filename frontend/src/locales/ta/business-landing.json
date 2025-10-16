@@ -1,0 +1,56 @@
+{
+  "loading": {
+    "title": "வணிகம் ஏற்றப்படுகிறது..."
+  },
+  "error": {
+    "notFound": "வணிகம் கண்டுபிடிக்கப்படவில்லை",
+    "notFoundMessage": "நீங்கள் தேடும் வணிகம் இல்லை அல்லது இனி கிடைக்காது."
+  },
+  "sections": {
+    "contactInformation": "தொடர்பு தகவல்",
+    "operatingHours": "செயல்படும் நேரம்",
+    "ourServices": "எங்கள் சேவைகள்"
+  },
+  "contact": {
+    "address": "முகவரி",
+    "phone": "தொலைபேசி",
+    "email": "மின்னஞ்சல்",
+    "timeZone": "நேர மண்டலம்"
+  },
+  "services": {
+    "duration": "{duration} நிமிடம்",
+    "paymentOption": {
+      "postpaid": "சேவைக்குப் பிறகு செலுத்துங்கள்"
+    }
+  },
+  "cta": {
+    "bookAppointment": "சந்திப்பை பதிவு செய்யுங்கள்",
+    "bookDescription": "உங்கள் சந்திப்பை திட்டமிட மேலே உள்ள பொத்தானை கிளிக் செய்யவும்"
+  },
+  "photos": {
+    "title": "புகைப்படங்கள்",
+    "viewAllPhotos": "அனைத்து புகைப்படங்களையும் காண்க",
+    "viewAll": "அனைத்தையும் காண்க"
+  },
+  "operatingHours": {
+    "hoursNotAvailable": "நேரம் கிடைக்கவில்லை",
+    "loading": "ஏற்றுகிறது...",
+    "openNow": "இப்போது திறந்துள்ளது",
+    "closed": "மூடப்பட்டது",
+    "statusUnavailable": "நிலை கிடைக்கவில்லை",
+    "opens": "திறக்கும்",
+    "closes": "மூடும்",
+    "at": "மணிக்கு",
+    "today": "இன்று",
+    "closedAllDay": "மூடப்பட்டது",
+    "days": {
+      "sun": "ஞாயி",
+      "mon": "திங்",
+      "tue": "செவ்",
+      "wed": "புத",
+      "thu": "வியா",
+      "fri": "வெள்",
+      "sat": "சனி"
+    }
+  }
+}

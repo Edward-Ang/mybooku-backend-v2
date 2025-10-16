@@ -1,0 +1,395 @@
+/* Google Auth Responsive Design & Theme Integration Enhancements */
+
+/* Enhanced responsive breakpoints for Google Auth components */
+@media (max-width: 320px) {
+  .google-auth-button {
+    font-size: 0.875rem;
+    padding: 0.75rem 1rem;
+  }
+  
+  .google-auth-icon {
+    width: 1rem;
+    height: 1rem;
+  }
+}
+
+@media (min-width: 321px) and (max-width: 768px) {
+  .google-auth-button {
+    font-size: 1rem;
+    padding: 0.875rem 1.25rem;
+  }
+  
+  .google-auth-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+}
+
+@media (min-width: 769px) {
+  .google-auth-button {
+    font-size: 1rem;
+    padding: 1rem 1.5rem;
+  }
+  
+  .google-auth-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+}
+
+/* Enhanced theme transition animations */
+.google-auth-container {
+  transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.google-auth-button {
+  transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  transform-origin: center;
+}
+
+.google-auth-button:hover {
+  transform: translateY(-1px) scale(1.02);
+  transition-duration: 150ms;
+}
+
+.google-auth-button:active {
+  transform: translateY(0) scale(0.98);
+  transition-duration: 100ms;
+}
+
+/* Theme-specific enhancements */
+.light .google-auth-button {
+  background: linear-gradient(135deg, 
+    hsl(var(--background)) 0%, 
+    hsl(var(--background) / 0.98) 100%);
+  border: 1px solid hsl(var(--border) / 0.6);
+  box-shadow: 
+    0 1px 3px hsl(var(--foreground) / 0.1),
+    0 1px 2px hsl(var(--foreground) / 0.06);
+}
+
+.light .google-auth-button:hover {
+  background: linear-gradient(135deg, 
+    hsl(var(--accent) / 0.5) 0%, 
+    hsl(var(--accent) / 0.3) 100%);
+  border-color: hsl(var(--border));
+  box-shadow: 
+    0 4px 6px hsl(var(--foreground) / 0.1),
+    0 2px 4px hsl(var(--foreground) / 0.06);
+}
+
+.dark .google-auth-button {
+  background: linear-gradient(135deg, 
+    hsl(var(--background)) 0%, 
+    hsl(var(--background) / 0.95) 100%);
+  border: 1px solid hsl(var(--border) / 0.4);
+  box-shadow: 
+    0 1px 3px hsl(0 0% 0% / 0.2),
+    0 1px 2px hsl(0 0% 0% / 0.1);
+}
+
+.dark .google-auth-button:hover {
+  background: linear-gradient(135deg, 
+    hsl(var(--accent) / 0.3) 0%, 
+    hsl(var(--accent) / 0.2) 100%);
+  border-color: hsl(var(--border) / 0.6);
+  box-shadow: 
+    0 4px 6px hsl(0 0% 0% / 0.3),
+    0 2px 4px hsl(0 0% 0% / 0.15);
+}
+
+/* Loading state enhancements */
+.google-auth-button.loading {
+  cursor: wait;
+  pointer-events: none;
+}
+
+.google-auth-button.loading .google-auth-spinner {
+  animation: spin 1s linear infinite;
+}
+
+.google-auth-button.loading .google-auth-text {
+  opacity: 0.8;
+}
+
+/* Error state enhancements */
+.google-auth-error {
+  animation: slideInDown 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  margin-top: 0.5rem;
+}
+
+.google-auth-error.light {
+  background: linear-gradient(135deg, 
+    hsl(var(--destructive) / 0.1) 0%, 
+    hsl(var(--destructive) / 0.05) 100%);
+  border: 1px solid hsl(var(--destructive) / 0.2);
+  color: hsl(var(--destructive));
+}
+
+.google-auth-error.dark {
+  background: linear-gradient(135deg, 
+    hsl(var(--destructive) / 0.15) 0%, 
+    hsl(var(--destructive) / 0.1) 100%);
+  border: 1px solid hsl(var(--destructive) / 0.3);
+  color: hsl(var(--destructive));
+}
+
+/* Focus enhancements for accessibility */
+.google-auth-button:focus-visible {
+  outline: 2px solid hsl(var(--primary));
+  outline-offset: 2px;
+  border-radius: 0.5rem;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .google-auth-button {
+    border-width: 2px;
+    font-weight: 600;
+  }
+  
+  .google-auth-button:hover {
+    border-width: 3px;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .google-auth-button,
+  .google-auth-container,
+  .google-auth-error {
+    transition: none !important;
+    animation: none !important;
+  }
+  
+  .google-auth-button:hover {
+    transform: none !important;
+  }
+  
+  .google-auth-button:active {
+    transform: none !important;
+  }
+}
+
+/* Print styles */
+@media print {
+  .google-auth-button {
+    display: none;
+  }
+  
+  .google-auth-error {
+    background: white !important;
+    color: black !important;
+    border: 1px solid black !important;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  .google-auth-button {
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+  
+  .google-auth-button:hover {
+    transform: none;
+  }
+  
+  .google-auth-button:active {
+    transform: scale(0.95);
+    transition-duration: 50ms;
+  }
+}
+
+/* Landscape orientation adjustments */
+@media (orientation: landscape) and (max-height: 500px) {
+  .google-auth-container {
+    padding: 0.5rem 0;
+  }
+  
+  .google-auth-button {
+    height: 2.5rem;
+    font-size: 0.875rem;
+  }
+}
+
+/* Ultra-wide screen optimizations */
+@media (min-width: 1920px) {
+  .google-auth-button {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+
+/* Animations */
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Theme transition optimization */
+.theme-transitioning * {
+  transition-duration: 150ms !important;
+}
+
+/* Loading skeleton enhancements */
+.google-auth-skeleton {
+  background: linear-gradient(
+    90deg,
+    hsl(var(--muted)) 25%,
+    hsl(var(--muted) / 0.5) 50%,
+    hsl(var(--muted)) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Container query support for modern browsers */
+@container (max-width: 400px) {
+  .google-auth-button {
+    font-size: 0.875rem;
+    padding: 0.75rem;
+  }
+}
+
+@container (min-width: 401px) {
+  .google-auth-button {
+    font-size: 1rem;
+    padding: 1rem 1.25rem;
+  }
+}
+
+/* Enhanced error recovery styling */
+.google-auth-retry-button {
+  background: linear-gradient(135deg, 
+    hsl(var(--primary)) 0%, 
+    hsl(var(--primary) / 0.9) 100%);
+  color: hsl(var(--primary-foreground));
+  border: none;
+  transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.google-auth-retry-button:hover {
+  background: linear-gradient(135deg, 
+    hsl(var(--primary) / 0.9) 0%, 
+    hsl(var(--primary) / 0.8) 100%);
+  transform: translateY(-1px);
+}
+
+/* OAuth callback page enhancements */
+.oauth-callback-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: hsl(var(--background));
+}
+
+.oauth-callback-card {
+  width: 100%;
+  max-width: 28rem;
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: 0.75rem;
+  padding: 2rem;
+  box-shadow: 
+    0 4px 6px hsl(var(--foreground) / 0.1),
+    0 2px 4px hsl(var(--foreground) / 0.06);
+}
+
+.oauth-callback-icon {
+  width: 2rem;
+  height: 2rem;
+  margin: 0 auto 1rem;
+}
+
+.oauth-callback-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-align: center;
+  color: hsl(var(--foreground));
+  margin-bottom: 0.5rem;
+}
+
+.oauth-callback-description {
+  text-align: center;
+  color: hsl(var(--muted-foreground));
+  margin-bottom: 1.5rem;
+}
+
+.oauth-callback-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.oauth-callback-button {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.oauth-callback-button.primary {
+  background: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  border: none;
+}
+
+.oauth-callback-button.secondary {
+  background: transparent;
+  color: hsl(var(--foreground));
+  border: 1px solid hsl(var(--border));
+}
+
+.oauth-callback-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px hsl(var(--foreground) / 0.1);
+}
+
+/* Mobile-specific OAuth callback optimizations */
+@media (max-width: 640px) {
+  .oauth-callback-container {
+    padding: 0.5rem;
+  }
+  
+  .oauth-callback-card {
+    padding: 1.5rem;
+  }
+  
+  .oauth-callback-title {
+    font-size: 1.125rem;
+  }
+  
+  .oauth-callback-description {
+    font-size: 0.875rem;
+  }
+}

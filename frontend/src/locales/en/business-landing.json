@@ -1,0 +1,56 @@
+{
+  "loading": {
+    "title": "Loading business..."
+  },
+  "error": {
+    "notFound": "Business Not Found",
+    "notFoundMessage": "The business you're looking for doesn't exist or is no longer available."
+  },
+  "sections": {
+    "contactInformation": "Contact Information",
+    "operatingHours": "Operating Hours",
+    "ourServices": "Our Services"
+  },
+  "contact": {
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "timeZone": "Time Zone"
+  },
+  "services": {
+    "duration": "{duration} min",
+    "paymentOption": {
+      "postpaid": "Pay after service"
+    }
+  },
+  "cta": {
+    "bookAppointment": "Book an Appointment",
+    "bookDescription": "Click the button above to schedule your appointment"
+  },
+  "photos": {
+    "title": "Photos",
+    "viewAllPhotos": "View all photos",
+    "viewAll": "View all"
+  },
+  "operatingHours": {
+    "hoursNotAvailable": "Hours not available",
+    "loading": "Loading...",
+    "openNow": "Open Now",
+    "closed": "Closed",
+    "statusUnavailable": "Status unavailable",
+    "opens": "Opens",
+    "closes": "Closes",
+    "at": "at",
+    "today": "Today",
+    "closedAllDay": "Closed",
+    "days": {
+      "sun": "Sun",
+      "mon": "Mon",
+      "tue": "Tue",
+      "wed": "Wed",
+      "thu": "Thu",
+      "fri": "Fri",
+      "sat": "Sat"
+    }
+  }
+}

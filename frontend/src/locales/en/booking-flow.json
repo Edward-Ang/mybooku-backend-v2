@@ -1,0 +1,89 @@
+{
+  "booking": {
+    "loading": "Loading...",
+    "businessNotFound": "Business Not Found",
+    "unableToLoadBusiness": "Unable to load business",
+    "goHome": "Go Home",
+    "backTo": "Back to {businessName}"
+  },
+  "steps": {
+    "service": "Service",
+    "date": "Date",
+    "time": "Time",
+    "details": "Details"
+  },
+  "serviceSelection": {
+    "title": "Select a Service",
+    "noServices": "No services available at this time.",
+    "duration": "{duration} min"
+  },
+  "dateSelection": {
+    "title": "Select a Date",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "days": {
+      "sun": "Sun",
+      "mon": "Mon",
+      "tue": "Tue",
+      "wed": "Wed",
+      "thu": "Thu",
+      "fri": "Fri",
+      "sat": "Sat"
+    }
+  },
+  "timeSelection": {
+    "title": "Select a Time",
+    "loadingSlots": "Loading available times...",
+    "noSlots": {
+      "title": "No Available Time Slots",
+      "message": "All time slots for this date are fully booked. Please select another date."
+    },
+    "slotUnavailable": {
+      "title": "Time Slot No Longer Available",
+      "message": "Please select a different time slot from the available options below."
+    },
+    "lateNight": "Late Night",
+    "morning": "Morning",
+    "afternoon": "Afternoon",
+    "evening": "Evening"
+  },
+  "customerInfo": {
+    "title": "Your Details",
+    "fullName": "Full Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "placeholders": {
+      "name": "John Doe",
+      "email": "john@example.com",
+      "phone": "+1 (555) 123-4567"
+    }
+  },
+  "bookingSummary": {
+    "title": "Booking Summary",
+    "service": "Service",
+    "date": "Date",
+    "time": "Time",
+    "total": "Total",
+    "notSelected": "Not selected",
+    "minutes": "{duration} minutes"
+  },
+  "bookingButtons": {
+    "confirmBooking": "Confirm Booking",
+    "creatingBooking": "Creating Booking...",
+    "addToCalendar": "Add to Google Calendar",
+    "backToBusiness": "Back to Business",
+    "bookAnother": "Book Another"
+  },
+  "bookingSuccess": {
+    "title": "Booking Confirmed!",
+    "message": "Your booking has been successfully created. You will receive a confirmation email shortly.",
+    "bookingNumber": "Booking Number",
+    "labels": {
+      "business": "Business",
+      "service": "Service",
+      "dateTime": "Date & Time",
+      "contact": "Contact"
+    },
+    "dateTimeFormat": "{date} at {time}"
+  }
+}
